@@ -15,5 +15,10 @@ The project illustrates how structured analysis and documented methods can suppo
 ## Limitations
 Normalised keys matched 100 of 100 records in the subsequent reconciliation; conflicting source values require separate review.
 
-## Project materials
-Supporting coursework and analysis files are being prepared for publication separately.
+## Project files
+
+- [Datasets-1](Datasets-1.xlsx)
+- [METHODOLOGY](METHODOLOGY.md)
+- [reconciled journey](reconciled_journey.csv)
+
+Open the linked files to explore the supporting coursework and analysis. Download Office workbooks and presentations for their full functionality.
